@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="site-nav" id="siteNav" aria-label="Primary">
+    <div class="nav-left">
+      <a href="#home" class="brand">
+        <span class="logo">KB</span>
+        <div>
+          <h1>Studio</h1>
+        </div>
+      </a>
+    </div>
+
+    <div class="nav-items" id="navItems">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#features">Features</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#blog">Blog</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 6h18M3 12h18M3 18h18" />
+      </svg>
+    </button>
+
+    <div class="mobile-menu" id="mobileMenu" role="menu" aria-hidden="true">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#projects">Projects</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h2>Home</h2>
+      <p>Demo content to show the fixed nav over the page. Scroll down to see the nav change style.</p>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <p>Interactive hover, scroll-based style change and mobile support.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>Use the navigation to jump between sections. Active link is updated as you click.</p>
+    </section>
+
+    <section id="blog">
+      <h2>Blog</h2>
+      <p>Longer content will show the scrolled state (background + shadow) after scrolling past threshold.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Footer-like section for contact details in a real site.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
